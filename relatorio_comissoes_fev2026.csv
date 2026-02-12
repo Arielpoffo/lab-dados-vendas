@@ -1,0 +1,4 @@
+id_venda;vendedor;loja;valor_venda;data;valor_comissao
+101;Ana;MATRIZ;1000.0;2026-02-12;100.0
+103;Carlos;MATRIZ;1200.5;2026-02-12;120.05000000000001
+104;Ana;FILIAL 1;3000.0;2026-02-12;300.0

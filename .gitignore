@@ -1,0 +1,14 @@
+# Ignorar a pasta do ambiente virtual (é pesada e inútil para os outros)
+venv/
+.venv/
+
+# Ignorar arquivos de chaves de segurança (CRÍTICO!)
+*.json
+*.key
+
+# Ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ignorar arquivos de configuração do sistema
+.DS_Store

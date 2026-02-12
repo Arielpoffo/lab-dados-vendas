@@ -1,0 +1,30 @@
+[0m17:02:03.882719 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B91720C350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B91BA48ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B91B9F78D0>]}
+
+
+============================== 17:02:03.913953 | 69f581ec-cc53-4acb-b539-061f9e6b040c ==============================
+[0m17:02:03.913953 [info ] [MainThread]: Running with dbt=1.11.4
+[0m17:02:03.913953 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt init projeto_vendas', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:02:03.935793 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Admin\.dbt
+[0m17:02:03.935793 [debug] [MainThread]: Starter project path: D:\Projetos\LabDados\venv\Lib\site-packages\dbt\include\starter_project
+[0m17:02:04.014098 [info ] [MainThread]: 
+Your new dbt project "projeto_vendas" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:02:04.015097 [info ] [MainThread]: Setting up your profile.
+[0m17:05:27.771195 [info ] [MainThread]: Profile projeto_vendas written to C:\Users\Admin\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m17:05:27.771195 [debug] [MainThread]: Command `dbt init` succeeded at 17:05:27.771195 after 203.98 seconds
+[0m17:05:27.771195 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B91BA48510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B91BA44690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B91B9F5ED0>]}
+[0m17:05:27.771195 [debug] [MainThread]: Flushing usage events
+[0m17:05:28.838781 [debug] [MainThread]: An error was encountered while trying to flush usage events
